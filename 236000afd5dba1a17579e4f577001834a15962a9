@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54ff464a_133dd5c1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1600736
+      },
+      "writtenOn": "2022-03-31T00:54:20Z",
+      "side": 1,
+      "message": "are you going to make this change manually everytime, or are you going to make a Copybara job for it?\n\nalso, does this actually build as is without setting `path_to_android-system-sdk` ?",
+      "revId": "236000afd5dba1a17579e4f577001834a15962a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6b9ceb27_6e1f0bc6",
+        "filename": "CarTemplatesHost.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1600736
+      },
+      "writtenOn": "2022-03-31T00:54:20Z",
+      "side": 1,
+      "message": "does this actually do anything? looks like you dont have a Soong/Make build anyways? or are you expecting OEMs to use this with prebuilts of this source code?\nsame with the permission xml file",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 18
+      },
+      "revId": "236000afd5dba1a17579e4f577001834a15962a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7596d8e1_7a34ae8e",
+        "filename": "OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1600736
+      },
+      "writtenOn": "2022-03-31T00:54:20Z",
+      "side": 1,
+      "message": "I\u0027d add igorr@ too.",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 7
+      },
+      "revId": "236000afd5dba1a17579e4f577001834a15962a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
