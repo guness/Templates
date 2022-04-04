@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "10436a54_984eac20",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1455398
+      },
+      "writtenOn": "2022-04-04T18:26:17Z",
+      "side": 1,
+      "message": "I mentioned it here https://source.android.com/devices/automotive/hmi/aosp_host#create-the-aosp-host-apk",
+      "parentUuid": "54ff464a_133dd5c1",
+      "revId": "236000afd5dba1a17579e4f577001834a15962a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6b9ceb27_6e1f0bc6",
@@ -41,6 +59,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "607a2f14_03a69995",
+        "filename": "CarTemplatesHost.mk",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1455398
+      },
+      "writtenOn": "2022-04-04T18:26:17Z",
+      "side": 1,
+      "message": "Make sense, deleted, I mentioned it https://source.android.com/devices/automotive/hmi/aosp_host#add-the-permissions-config anyway.",
+      "parentUuid": "6b9ceb27_6e1f0bc6",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 18
+      },
+      "revId": "236000afd5dba1a17579e4f577001834a15962a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7596d8e1_7a34ae8e",
@@ -54,6 +96,30 @@
       "writtenOn": "2022-03-31T00:54:20Z",
       "side": 1,
       "message": "I\u0027d add igorr@ too.",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 7
+      },
+      "revId": "236000afd5dba1a17579e4f577001834a15962a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8de9b522_23d20527",
+        "filename": "OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1455398
+      },
+      "writtenOn": "2022-04-04T18:26:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7596d8e1_7a34ae8e",
       "range": {
         "startLine": 1,
         "startChar": 0,
