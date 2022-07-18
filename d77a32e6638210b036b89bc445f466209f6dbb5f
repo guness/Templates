@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "208fe737_435f672f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1455398
+      },
+      "writtenOn": "2022-07-18T22:43:42Z",
+      "side": 1,
+      "message": "Cristain - Pls add current owner here, thanks",
+      "revId": "d77a32e6638210b036b89bc445f466209f6dbb5f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
