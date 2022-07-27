@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e1cabb72_b48ecb5e",
+        "filename": "OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1455398
+      },
+      "writtenOn": "2022-07-27T23:10:26Z",
+      "side": 1,
+      "message": "nit: I\u0027m not sure if this should be mentioned. This repro is visible to public.",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 23
+      },
+      "revId": "c7f0099644b14d828b5534b34ed09daae31aec68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
