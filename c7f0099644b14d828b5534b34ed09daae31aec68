@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "20cbe7c9_8d64d67d",
+        "filename": "OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1461250
+      },
+      "writtenOn": "2022-07-27T23:14:27Z",
+      "side": 1,
+      "message": "This is our AOSP / public facing bug component which is mentioned in our other AOSP OWNERS file, so I opted to keep it here.",
+      "parentUuid": "e1cabb72_b48ecb5e",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 23
+      },
+      "revId": "c7f0099644b14d828b5534b34ed09daae31aec68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7c25eb4b_306529eb",
