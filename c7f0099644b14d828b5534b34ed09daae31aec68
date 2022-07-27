@@ -69,6 +69,30 @@
       },
       "revId": "c7f0099644b14d828b5534b34ed09daae31aec68",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b85fe0c3_930e9a53",
+        "filename": "OWNERS",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1461250
+      },
+      "writtenOn": "2022-07-27T23:16:05Z",
+      "side": 1,
+      "message": "This prevents Dave from showing up as a suggested reviewer in Gerrit, but still allows him to LGTM. We don\u0027t want people proposing things in this repo to send CLs to Dave over the owners below, but he should still have the power to LGTM as a last resort.",
+      "parentUuid": "7c25eb4b_306529eb",
+      "range": {
+        "startLine": 2,
+        "startChar": 26,
+        "endLine": 2,
+        "endChar": 51
+      },
+      "revId": "c7f0099644b14d828b5534b34ed09daae31aec68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
